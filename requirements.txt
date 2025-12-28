@@ -1,0 +1,19 @@
+# Mevcut
+crewai==0.80.0
+langchain-openai==0.2.10
+langchain-community==0.3.14
+python-dotenv==1.0.1
+duckduckgo-search==6.3.5
+setuptools==80.9.0
+
+# UI
+rich==13.7.0
+questionary==2.1.1
+
+# Export
+markdown2==2.5.4
+weasyprint==67.0
+python-docx==1.1.0
+
+# Analytics
+textstat==0.7.12

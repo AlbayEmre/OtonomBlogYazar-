@@ -1,0 +1,10 @@
+{
+  "default_settings": {
+    "length": "long",
+    "tone": "formal",
+    "language": "tr",
+    "formats": [
+      "md"
+    ]
+  }
+}
